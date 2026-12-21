@@ -6,3 +6,15 @@ body{
 main{
     flex-grow: 1;
 }
+
+.acordeon{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.carrusel{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.carrusel-descripcion{
+    color: white;
+}
